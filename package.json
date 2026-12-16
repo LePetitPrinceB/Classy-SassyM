@@ -1,0 +1,31 @@
+{
+  "name": "classy-sassy-m",
+  "productName": "Classy&SassyM",
+  "version": "1.0.0",
+  "description": "Classy&SassyM — Modern desktop music player with dynamic ambient glass UI, faithful progressive cover illustration, fluid ribbon waveform, and synchronized lyrics.",
+  "main": "dist-electron/main.js",
+  "private": true,
+  "scripts": {
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit",
+    "dev:vite": "node ./node_modules/vite/bin/vite.js",
+    "build:electron": "node ./node_modules/typescript/bin/tsc -p tsconfig.electron.json",
+    "build:web": "node ./node_modules/vite/bin/vite.js build",
+    "build": "node ./node_modules/typescript/bin/tsc -p tsconfig.electron.json && node ./node_modules/vite/bin/vite.js build",
+    "start": "npm run build && node ./scripts/launch-electron.cjs",
+    "preview:electron": "node ./scripts/launch-electron.cjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^34.2.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.1"
+  }
+}

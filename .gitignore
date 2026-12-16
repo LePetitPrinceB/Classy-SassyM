@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+out/
+
+# Environment & secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+credentials*
+
+# Logs & OS files
+*.log
+npm-debug.log*
+Thumbs.db
+.DS_Store
